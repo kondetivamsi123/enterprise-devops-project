@@ -1,14 +1,15 @@
+
+
 terraform {
 
   backend "azurerm" {
+    resource_group_name  = "employee-devops-rg"
 
-    resource_group_name = "terraform-rg"
+    storage_account_name = "vamsitfstate12345"
 
-    storage_account_name = "tfstate123"
+    container_name       = "tfstate"
 
-    container_name = "tfstate"
-
-    key = "prod.tfstate"
+    key                  = "terraform.tfstate"
 
   }
 
