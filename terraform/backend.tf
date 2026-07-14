@@ -1,15 +1,15 @@
 terraform {
 
- backend "azurerm" {
+  backend "azurerm" {
 
-   resource_group_name  = "terraform-rg"
+    resource_group_name = "terraform-rg"
 
-   storage_account_name = "tfstate123"
+    storage_account_name = "tfstate123"
 
-   container_name       = "tfstate"
+    container_name = "tfstate"
 
-   key                  = "prod.tfstate"
+    key = "prod.tfstate"
 
- }
+  }
 
 }

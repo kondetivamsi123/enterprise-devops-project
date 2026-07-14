@@ -29,10 +29,10 @@ output "tenant_id" {
 
 module "resource_group" {
 
- source="./modules/resource-group"
+  source = "./modules/resource-group"
 
- rg_name="employee-rg"
+  rg_name = "employee-rg"
 
- location="Central India"
+  location = "Central India"
 
 }
