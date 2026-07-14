@@ -1,7 +1,6 @@
-resource "azurerm_resource_group" "employee_rg" {
+module "resource_group" {
+  source   = "./modules/resource-group"
 
-  name     = var.resource_group_name
-
-  location = var.location
-
+  rg_name  = "employee-devops-rg"
+  location = "Central India"
 }
