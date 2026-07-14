@@ -1,27 +1,27 @@
 variable "subscription_id" {
-  description = "Azure Subscription ID"
-  type        = string
+  type = string
 }
 
 variable "resource_group_name" {
-  description = "Resource Group Name"
-  type        = string
+  type = string
 }
 
 variable "location" {
-  description = "Azure Region"
-  type        = string
+  type = string
 }
 
+variable "vnet_name" {
+  type = string
+}
 
-variable "resource_group_name" {}
+variable "subnet_name" {
+  type = string
+}
 
-variable "location" {}
+variable "address_space" {
+  type = list(string)
+}
 
-variable "vnet_name" {}
-
-variable "subnet_name" {}
-
-variable "address_space" {}
-
-variable "subnet_prefix" {}
+variable "subnet_prefix" {
+  type = list(string)
+}
